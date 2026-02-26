@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bolresearch
+    username: bol
+    password: bol
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+
+app:
+  shortlist:
+    defaultLimit: 10
+
+bol:
+  auth:
+    client-id: 257cbb37-0239-4e08-82f9-9bb976a5adea
+    client-secret: ?T4EGU8xM6?V6sjwGJ?I7GxGrtAjBwKkMqtm0W5ia7(EX)kg!F?grXmr0@HmKZ3(
+    token-url: https://login.bol.com/token
+  api:
+    base-url: "https://api.bol.com"
